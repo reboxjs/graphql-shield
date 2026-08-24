@@ -1,12 +1,12 @@
 {
-  "name": "graphql-shield",
+  "name": "@reboxjs/graphql-shield",
   "description": "GraphQL Server permissions as another layer of abstraction!",
   "version": "7.6.5",
   "author": "Matic Zavadlal <matic.zavadlal@gmail.com>",
-  "homepage": "https://github.com/maticzav/graphql-shield",
+  "homepage": "https://github.com/reboxjs/graphql-shield",
   "repository": {
     "type": "git",
-    "url": "https://github.com/maticzav/graphql-shield.git"
+    "url": "https://github.com/reboxjs/graphql-shield.git"
   },
   "scripts": {
     "check": "tsc --noEmit"
