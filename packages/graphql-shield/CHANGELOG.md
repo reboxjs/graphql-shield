@@ -1,5 +1,11 @@
 # graphql-shield
 
+## 7.6.6
+
+### Patch Changes
+
+- [`4fda6e4`](https://github.com/maticzav/graphql-shield/commit/4fda6e4f95c12b85404712342fc09c4cef03a6bb) Thanks [@raheelriax](https://github.com/raheelriax)! - Add a changeset for the `util.isUndefined` removal fixed in #1552 (76dd222). That fix landed on `master` without a changeset, so it's never been released — `graphql-shield` crashes on runtimes where the deprecated `util.isUndefined` has been removed, since it's still called in `RuleChain`/`RuleRace` iteration. This changeset lets the existing release workflow cut a patch release containing the fix, published under this fork's scope (`@cdmbase/graphql-shield`) since we don't own the unscoped `graphql-shield` name on npm.
+
 ## 7.6.5
 
 ### Patch Changes
